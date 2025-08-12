@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ذكريات وسيم</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #eef2ff;
+    color: #222;
+    padding: 20px;
+    max-width: 800px;
+    margin: auto;
+  }
+  header {
+    text-align: center;
+    font-size: 30px;
+    color: #3344aa;
+    margin-bottom: 20px;
+  }
+  nav {
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #3344aa;
+    font-weight: bold;
+    transition: color 0.3s ease;
+  }
+  nav a:hover {
+    color: #5577ee;
+    text-decoration: underline;
+  }
+  section {
+    margin-bottom: 40px;
+    background: white;
+    padding: 15px 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 8px #aaa;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+  }
+  section.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  h2 {
+    color: #223366;
+    transition: color 0.3s ease;
+  }
+  h2:hover {
+    color: #5577ee;
+  }
+  ul li {
+    margin-bottom: 10px;
+  }
+</style>
+</head>
+<body>
+
+<header>ذكريات وسيم</header>
+
+<nav>
+  <a href="#story">القصة</a>
+  <a href="#timeline">الخط الزمني</a>
+  <a href="#memories">الذكريات</a>
+</nav>
+
+<section id="story" class="section">
+  <h2>قصة وسيم</h2>
+  <p>كان وسيم رجلاً بسيطاً، يحمل قلبًا نقيًا وإيمانًا صادقًا بالحب الحقيقي. التقى بـ"لبنى" في فصل الربيع، حين كانت الأزهار تتفتح والنسائم تحمل عبير الأمل. أحبها بكل ما أوتي من قوة، واهتم بها كأنها زهرة في بستان حياته.</p>
+  <p>مرّت الشهور وكانت العلاقة تنمو كالنبتة في تربة خصبة، ولكن شيئًا غامضًا بدأ يتسلل بينهما، ظل وسيم يشعر بأن هناك سرًا مخفيًا وراء ابتسامات لبنى.</p>
+  <p>في يومٍ ما، اكتشف وسيم الحقيقة الصادمة: لبنى كانت تخونه مع صديقه المقرّب "كريم"، الذي وثق به أكثر من أي شخص آخر في حياته. الصدمة كانت كالسهم القاتل، قلبت حياته إلى جحيم من الألم والغدر.</p>
+  <p>لبنى لم تكتفِ بالخيانة، بل تزوجت من كريم بعد فترة قصيرة، تاركة وسيم وسط أطلال حلمه المدمر.</p>
+  <p>رغم كل ذلك، وجد وسيم في أعماقه القوة ليبدأ من جديد، يتعلم كيف يصفح ويغفر، ويحول الألم إلى درسٍ وعبرة.</p>
+</section>
+
+<section id="timeline" class="section">
+  <h2>الخط الزمني للأحداث</h2>
+  <ul>
+    <li>لقاء وسيم مع لبنى في الربيع، بداية قصة حب مليئة بالأمل.</li>
+    <li>توطيد العلاقة وشهور من السعادة.</li>
+    <li>بداية الشكوك وشعور وسيم بتصرفات غير مفسرة من لبنى.</li>
+    <li>اكتشاف الخيانة مع الصديق المقرب كريم، انهيار الثقة.</li>
+    <li>مواجهة لبنى وكريم، وترك وسيم للمدينة لفترة قصيرة للهروب من الألم.</li>
+    <li>عودة وسيم بتصميم على بناء حياته من جديد والبدء في مسار جديد.</li>
+    <li>مواجهة الذكريات والألم والبدء في قبول التجربة وتحويلها لقوة داخلية.</li>
+    <li>نجاح وسيم في عمله وتحقيق ذاته، وإلهام الآخرين بقصته.</li>
+  </ul>
+</section>
+
+<section id="memories" class="section">
+  <h2>ذكريات وسيم</h2>
+  <p>الضحكات واللحظات الجميلة قبل الألم، والتي علمته الصبر والقوة.</p>
+</section>
+
+<script>
+  function onScroll() {
+    const sections = document.querySelectorAll('.section');
+    const triggerBottom = window.innerHeight * 0.85;
+    sections.forEach(section => {
+      const boxTop = section.getBoundingClientRect().top;
+      if(boxTop < triggerBottom){
+        section.classList.add('visible');
+      }
+    });
+  }
+  window.addEventListener('scroll', onScroll);
+  window.addEventListener('load', onScroll);
+</script>
+
+</body>
+</html>
